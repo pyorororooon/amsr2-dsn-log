@@ -1,0 +1,71 @@
+<dsn>
+	<station name="gdscc" friendlyName="Goldstone" timeUTC="1796811008000" timeZoneOffset="-28800000.0"/>
+	<dish name="DSS14" azimuthAngle="0" elevationAngle="90" windSpeed="" isMSPA="false" isArray="false" isDDOR="false" activity="Engineering Upgrades">
+		<target name="DSN" id="99" uplegRange="-1" downlegRange="-1" rtlt="-1"/>
+	</dish>
+	<dish name="DSS26" azimuthAngle="315" elevationAngle="61" windSpeed="4" isMSPA="false" isArray="false" isDDOR="false" activity="Spacecraft Telemetry, Tracking, and Command">
+		<upSignal active="true" signalType="data" dataRate="0" frequency="0" band="S" power="0.1" spacecraft="TESS" spacecraftID="-95"/>
+		<downSignal active="true" signalType="data" dataRate="1000000" frequency="0" band="S" power="-110" spacecraft="TESS" spacecraftID="-95"/>
+		<target name="TESS" id="95" uplegRange="89500" downlegRange="89500" rtlt="0.6"/>
+	</dish>
+	<dish name="DSS25" azimuthAngle="116" elevationAngle="51" windSpeed="4" isMSPA="false" isArray="false" isDDOR="false" activity="Spacecraft Telemetry, Tracking, and Command">
+		<upSignal active="true" signalType="data" dataRate="0" frequency="0" band="X" power="18" spacecraft="JNO" spacecraftID="-61"/>
+		<downSignal active="true" signalType="data" dataRate="35090" frequency="0" band="X" power="-130" spacecraft="JNO" spacecraftID="-61"/>
+		<target name="JNO" id="61" uplegRange="732000000" downlegRange="732000000" rtlt="4880"/>
+	</dish>
+	<dish name="DSS24" azimuthAngle="109" elevationAngle="44" windSpeed="4" isMSPA="false" isArray="false" isDDOR="false" activity="Spacecraft Telemetry, Tracking, and Command">
+		<downSignal active="true" signalType="data" dataRate="3000000" frequency="0" band="X" power="-120" spacecraft="MRO" spacecraftID="-74"/>
+		<upSignal active="true" signalType="data" dataRate="0" frequency="0" band="X" power="9.9" spacecraft="TGO" spacecraftID="-143"/>
+		<downSignal active="true" signalType="data" dataRate="1000000" frequency="0" band="X" power="-120" spacecraft="TGO" spacecraftID="-143"/>
+		<target name="MRO" id="74" uplegRange="165000000" downlegRange="165000000" rtlt="1100"/>
+		<target name="TGO" id="143" uplegRange="165000000" downlegRange="165000000" rtlt="1100"/>
+	</dish>
+	<dish name="DSS23" azimuthAngle="109" elevationAngle="44" windSpeed="4" isMSPA="false" isArray="false" isDDOR="false" activity="Spacecraft Telemetry, Tracking, and Command">
+		<upSignal active="true" signalType="data" dataRate="0" frequency="0" band="X" power="18" spacecraft="M20" spacecraftID="-168"/>
+		<downSignal active="false" signalType="none" dataRate="3125" frequency="0" band="X" power="-480" spacecraft="M20" spacecraftID="-168"/>
+		<target name="M20" id="168" uplegRange="165000000" downlegRange="165000000" rtlt="1100"/>
+	</dish>
+	<station name="mdscc" friendlyName="Madrid" timeUTC="1796811008000" timeZoneOffset="3600000.0"/>
+	<dish name="DSS55" azimuthAngle="0" elevationAngle="90" windSpeed="" isMSPA="false" isArray="false" isDDOR="false" activity="Engineering Upgrades">
+		<target name="DSN" id="99" uplegRange="-1" downlegRange="-1" rtlt="-1"/>
+	</dish>
+	<dish name="DSS54" azimuthAngle="163" elevationAngle="27" windSpeed="0" isMSPA="false" isArray="false" isDDOR="false" activity="Spacecraft Telemetry, Tracking, and Command">
+		<upSignal active="false" signalType="none" dataRate="0" frequency="0" band="X" power="0" spacecraft="BEPI" spacecraftID="-121"/>
+		<downSignal active="true" signalType="data" dataRate="104900" frequency="0" band="X" power="-130" spacecraft="BEPI" spacecraftID="-121"/>
+		<target name="BEPI" id="121" uplegRange="200000000" downlegRange="200000000" rtlt="1340"/>
+	</dish>
+	<dish name="DSS53" azimuthAngle="0" elevationAngle="90" windSpeed="" isMSPA="false" isArray="false" isDDOR="false" activity="Engineering Sustaining">
+		<target name="DSN" id="99" uplegRange="-1" downlegRange="-1" rtlt="-1"/>
+	</dish>
+	<dish name="DSS63" azimuthAngle="0" elevationAngle="90" windSpeed="" isMSPA="false" isArray="false" isDDOR="false" activity="Antenna Preventative Maintenance">
+		<target name="DSS" id="99" uplegRange="-1" downlegRange="-1" rtlt="-1"/>
+	</dish>
+	<dish name="DSS56" azimuthAngle="132" elevationAngle="13" windSpeed="0" isMSPA="false" isArray="false" isDDOR="false" activity="Spacecraft Telemetry, Tracking, and Command">
+		<upSignal active="true" signalType="data" dataRate="0" frequency="0" band="S" power="0.1" spacecraft="SOHO" spacecraftID="-21"/>
+		<downSignal active="true" signalType="data" dataRate="245800" frequency="0" band="S" power="-110" spacecraft="SOHO" spacecraftID="-21"/>
+		<target name="SOHO" id="21" uplegRange="1340000" downlegRange="1340000" rtlt="8.91"/>
+	</dish>
+	<dish name="DSS65" azimuthAngle="80" elevationAngle="90" windSpeed="0" isMSPA="false" isArray="false" isDDOR="false" activity="Spacecraft Telemetry, Tracking, and Command">
+		<upSignal active="false" signalType="none" dataRate="0" frequency="0" band="S" power="0" spacecraft="KPLO" spacecraftID="-155"/>
+		<downSignal active="false" signalType="none" dataRate="0" frequency="0" band="S" power="-170" spacecraft="KPLO" spacecraftID="-155"/>
+		<downSignal active="false" signalType="none" dataRate="0" frequency="0" band="X" power="-470" spacecraft="KPLO" spacecraftID="-155"/>
+		<target name="KPLO" id="155" uplegRange="404000" downlegRange="404000" rtlt="2.69"/>
+	</dish>
+	<station name="cdscc" friendlyName="Canberra" timeUTC="1796811008000" timeZoneOffset="39600000.0"/>
+	<dish name="DSS43" azimuthAngle="218" elevationAngle="37" windSpeed="0" isMSPA="false" isArray="false" isDDOR="false" activity="Spacecraft Telemetry, Tracking, and Command">
+		<downSignal active="true" signalType="data" dataRate="160" frequency="0" band="X" power="-160" spacecraft="VGR2" spacecraftID="-32"/>
+		<target name="VGR2" id="32" uplegRange="21700000000" downlegRange="21700000000" rtlt="145000"/>
+	</dish>
+	<dish name="DSS36" azimuthAngle="0" elevationAngle="90" windSpeed="0" isMSPA="false" isArray="false" isDDOR="false" activity="Engineering DEMO">
+		<upSignal active="true" signalType="data" dataRate="0" frequency="0" band="X" power="20" spacecraft="TEST" spacecraftID="-99"/>
+		<downSignal active="true" signalType="data" dataRate="0" frequency="0" band="Ka" power="-110" spacecraft="TEST" spacecraftID="-99"/>
+		<downSignal active="true" signalType="data" dataRate="0" frequency="0" band="X" power="-110" spacecraft="TEST" spacecraftID="-99"/>
+		<target name="TEST" id="99" uplegRange="37300" downlegRange="37300" rtlt="0.25"/>
+	</dish>
+	<dish name="DSS35" azimuthAngle="307" elevationAngle="44" windSpeed="0" isMSPA="false" isArray="false" isDDOR="false" activity="Spacecraft Telemetry, Tracking, and Command">
+		<upSignal active="true" signalType="data" dataRate="0" frequency="0" band="X" power="0.2" spacecraft="MMS4" spacecraftID="-113"/>
+		<downSignal active="true" signalType="data" dataRate="2500000" frequency="0" band="S" power="-110" spacecraft="MMS4" spacecraftID="-113"/>
+		<target name="MMS4" id="113" uplegRange="170000" downlegRange="170000" rtlt="1.13"/>
+	</dish>
+	<timestamp>1796811008000</timestamp>
+</dsn>

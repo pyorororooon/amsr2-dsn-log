@@ -59052,3 +59052,283 @@ poll_utc,feed_utc,pass_id,node,target_utc,dt_sec,station,dish,activity,azimuth_d
 2026-12-17T20:40:23Z,2026-12-17T20:40:19+00:00,134A,A,2026-12-17T20:31:20Z,543,Canberra,DSS36,"Spacecraft Telemetry, Tracking, and Command",319,37,10,S,,PSYC,X
 2026-12-17T20:40:23Z,2026-12-17T20:40:19+00:00,134A,A,2026-12-17T20:31:20Z,543,Canberra,DSS43,"Spacecraft Telemetry, Tracking, and Command",108,28,10,,,,
 2026-12-17T20:40:23Z,2026-12-17T20:40:19+00:00,134A,A,2026-12-17T20:31:20Z,543,Canberra,DSS34,"Spacecraft Telemetry, Tracking, and Command",328,37,10,,,,X
+2026-12-18T10:01:40Z,2026-12-18T10:01:37+00:00,045D,D,2026-12-18T10:11:40Z,-600,Goldstone,DSS14,Engineering Upgrades,0,90,,,,,
+2026-12-18T10:01:40Z,2026-12-18T10:01:37+00:00,045D,D,2026-12-18T10:11:40Z,-600,Goldstone,DSS25,"Spacecraft Telemetry, Tracking, and Command",0,90,,,,,
+2026-12-18T10:01:40Z,2026-12-18T10:01:37+00:00,045D,D,2026-12-18T10:11:40Z,-600,Goldstone,DSS24,Antenna Calibration,278,47,0,,,,
+2026-12-18T10:01:40Z,2026-12-18T10:01:37+00:00,045D,D,2026-12-18T10:11:40Z,-600,Goldstone,DSS23,"Spacecraft Telemetry, Tracking, and Command",114,47,0,,,,X
+2026-12-18T10:01:40Z,2026-12-18T10:01:37+00:00,045D,D,2026-12-18T10:11:40Z,-600,Madrid,DSS55,Engineering Upgrades,0,90,,,,,
+2026-12-18T10:01:40Z,2026-12-18T10:01:37+00:00,045D,D,2026-12-18T10:11:40Z,-600,Madrid,DSS56,Antenna Corrective Maintenance,0,90,,,,,
+2026-12-18T10:01:40Z,2026-12-18T10:01:37+00:00,045D,D,2026-12-18T10:11:40Z,-600,Madrid,DSS53,"Spacecraft Telemetry, Tracking, and Command",206,33,7,S,,STA,X
+2026-12-18T10:01:40Z,2026-12-18T10:01:37+00:00,045D,D,2026-12-18T10:11:40Z,-600,Madrid,DSS54,"Spacecraft Telemetry, Tracking, and Command",183,29,7,,,,X
+2026-12-18T10:01:40Z,2026-12-18T10:01:37+00:00,045D,D,2026-12-18T10:11:40Z,-600,Madrid,DSS63,"Spacecraft Telemetry, Tracking, and Command",131,66,7,,,,
+2026-12-18T10:01:40Z,2026-12-18T10:01:37+00:00,045D,D,2026-12-18T10:11:40Z,-600,Madrid,DSS65,"Spacecraft Telemetry, Tracking, and Command",0,90,,,,,
+2026-12-18T10:01:40Z,2026-12-18T10:01:37+00:00,045D,D,2026-12-18T10:11:40Z,-600,Canberra,DSS43,"Spacecraft Telemetry, Tracking, and Command",0,90,,,,,
+2026-12-18T10:01:40Z,2026-12-18T10:01:37+00:00,045D,D,2026-12-18T10:11:40Z,-600,Canberra,DSS34,"Spacecraft Telemetry, Tracking, and Command",0,90,,,,,
+2026-12-18T10:01:40Z,2026-12-18T10:01:37+00:00,045D,D,2026-12-18T10:11:40Z,-600,Canberra,DSS35,"Spacecraft Telemetry, Tracking, and Command",334,43,0,,,,
+2026-12-18T10:01:40Z,2026-12-18T10:01:37+00:00,045D,D,2026-12-18T10:11:40Z,-600,Canberra,DSS36,"Spacecraft Telemetry, Tracking, and Command",0,90,,,,,
+2026-12-18T10:02:40Z,2026-12-18T10:02:37+00:00,045D,D,2026-12-18T10:11:40Z,-540,Goldstone,DSS14,Engineering Upgrades,0,90,,,,,
+2026-12-18T10:02:40Z,2026-12-18T10:02:37+00:00,045D,D,2026-12-18T10:11:40Z,-540,Goldstone,DSS25,"Spacecraft Telemetry, Tracking, and Command",0,90,,,,,
+2026-12-18T10:02:40Z,2026-12-18T10:02:37+00:00,045D,D,2026-12-18T10:11:40Z,-540,Goldstone,DSS24,Antenna Calibration,278,47,0,,,,
+2026-12-18T10:02:40Z,2026-12-18T10:02:37+00:00,045D,D,2026-12-18T10:11:40Z,-540,Goldstone,DSS23,"Spacecraft Telemetry, Tracking, and Command",114,47,0,,,,X
+2026-12-18T10:02:40Z,2026-12-18T10:02:37+00:00,045D,D,2026-12-18T10:11:40Z,-540,Madrid,DSS55,Engineering Upgrades,0,90,,,,,
+2026-12-18T10:02:40Z,2026-12-18T10:02:37+00:00,045D,D,2026-12-18T10:11:40Z,-540,Madrid,DSS56,Antenna Corrective Maintenance,0,90,,,,,
+2026-12-18T10:02:40Z,2026-12-18T10:02:37+00:00,045D,D,2026-12-18T10:11:40Z,-540,Madrid,DSS53,"Spacecraft Telemetry, Tracking, and Command",206,33,8,S,,STA,X
+2026-12-18T10:02:40Z,2026-12-18T10:02:37+00:00,045D,D,2026-12-18T10:11:40Z,-540,Madrid,DSS54,"Spacecraft Telemetry, Tracking, and Command",184,29,8,,,,X
+2026-12-18T10:02:40Z,2026-12-18T10:02:37+00:00,045D,D,2026-12-18T10:11:40Z,-540,Madrid,DSS63,"Spacecraft Telemetry, Tracking, and Command",131,81,8,,,,
+2026-12-18T10:02:40Z,2026-12-18T10:02:37+00:00,045D,D,2026-12-18T10:11:40Z,-540,Madrid,DSS65,"Spacecraft Telemetry, Tracking, and Command",0,90,,,,,
+2026-12-18T10:02:40Z,2026-12-18T10:02:37+00:00,045D,D,2026-12-18T10:11:40Z,-540,Canberra,DSS43,"Spacecraft Telemetry, Tracking, and Command",0,90,,,,,
+2026-12-18T10:02:40Z,2026-12-18T10:02:37+00:00,045D,D,2026-12-18T10:11:40Z,-540,Canberra,DSS34,"Spacecraft Telemetry, Tracking, and Command",0,90,,,,,
+2026-12-18T10:02:40Z,2026-12-18T10:02:37+00:00,045D,D,2026-12-18T10:11:40Z,-540,Canberra,DSS35,"Spacecraft Telemetry, Tracking, and Command",334,43,13,,,,
+2026-12-18T10:02:40Z,2026-12-18T10:02:37+00:00,045D,D,2026-12-18T10:11:40Z,-540,Canberra,DSS36,"Spacecraft Telemetry, Tracking, and Command",0,90,,,,,
+2026-12-18T10:03:40Z,2026-12-18T10:03:38+00:00,045D,D,2026-12-18T10:11:40Z,-480,Goldstone,DSS14,Engineering Upgrades,0,90,,,,,
+2026-12-18T10:03:40Z,2026-12-18T10:03:38+00:00,045D,D,2026-12-18T10:11:40Z,-480,Goldstone,DSS25,"Spacecraft Telemetry, Tracking, and Command",0,90,,,,,
+2026-12-18T10:03:40Z,2026-12-18T10:03:38+00:00,045D,D,2026-12-18T10:11:40Z,-480,Goldstone,DSS24,Antenna Calibration,278,47,2,,,,
+2026-12-18T10:03:40Z,2026-12-18T10:03:38+00:00,045D,D,2026-12-18T10:11:40Z,-480,Goldstone,DSS23,"Spacecraft Telemetry, Tracking, and Command",114,47,1,,,,X
+2026-12-18T10:03:40Z,2026-12-18T10:03:38+00:00,045D,D,2026-12-18T10:11:40Z,-480,Madrid,DSS55,Engineering Upgrades,0,90,,,,,
+2026-12-18T10:03:40Z,2026-12-18T10:03:38+00:00,045D,D,2026-12-18T10:11:40Z,-480,Madrid,DSS56,Antenna Corrective Maintenance,0,90,,,,,
+2026-12-18T10:03:40Z,2026-12-18T10:03:38+00:00,045D,D,2026-12-18T10:11:40Z,-480,Madrid,DSS53,"Spacecraft Telemetry, Tracking, and Command",206,33,9,S,,STA,X
+2026-12-18T10:03:40Z,2026-12-18T10:03:38+00:00,045D,D,2026-12-18T10:11:40Z,-480,Madrid,DSS54,"Spacecraft Telemetry, Tracking, and Command",184,29,9,,,,X
+2026-12-18T10:03:40Z,2026-12-18T10:03:38+00:00,045D,D,2026-12-18T10:11:40Z,-480,Madrid,DSS63,"Spacecraft Telemetry, Tracking, and Command",131,88,9,,,,
+2026-12-18T10:03:40Z,2026-12-18T10:03:38+00:00,045D,D,2026-12-18T10:11:40Z,-480,Madrid,DSS65,"Spacecraft Telemetry, Tracking, and Command",0,90,,,,,
+2026-12-18T10:03:40Z,2026-12-18T10:03:38+00:00,045D,D,2026-12-18T10:11:40Z,-480,Canberra,DSS43,"Spacecraft Telemetry, Tracking, and Command",0,90,,,,,
+2026-12-18T10:03:40Z,2026-12-18T10:03:38+00:00,045D,D,2026-12-18T10:11:40Z,-480,Canberra,DSS34,"Spacecraft Telemetry, Tracking, and Command",0,90,,,,,
+2026-12-18T10:03:40Z,2026-12-18T10:03:38+00:00,045D,D,2026-12-18T10:11:40Z,-480,Canberra,DSS35,"Spacecraft Telemetry, Tracking, and Command",334,43,7,,,,
+2026-12-18T10:03:40Z,2026-12-18T10:03:38+00:00,045D,D,2026-12-18T10:11:40Z,-480,Canberra,DSS36,"Spacecraft Telemetry, Tracking, and Command",0,90,,,,,
+2026-12-18T10:04:40Z,2026-12-18T10:04:38+00:00,045D,D,2026-12-18T10:11:40Z,-420,Goldstone,DSS14,Engineering Upgrades,0,90,,,,,
+2026-12-18T10:04:40Z,2026-12-18T10:04:38+00:00,045D,D,2026-12-18T10:11:40Z,-420,Goldstone,DSS25,"Spacecraft Telemetry, Tracking, and Command",0,90,,,,,
+2026-12-18T10:04:40Z,2026-12-18T10:04:38+00:00,045D,D,2026-12-18T10:11:40Z,-420,Goldstone,DSS24,Antenna Calibration,278,47,2,,,,
+2026-12-18T10:04:40Z,2026-12-18T10:04:38+00:00,045D,D,2026-12-18T10:11:40Z,-420,Goldstone,DSS23,"Spacecraft Telemetry, Tracking, and Command",115,47,2,,,,X
+2026-12-18T10:04:40Z,2026-12-18T10:04:38+00:00,045D,D,2026-12-18T10:11:40Z,-420,Madrid,DSS55,Engineering Upgrades,0,90,,,,,
+2026-12-18T10:04:40Z,2026-12-18T10:04:38+00:00,045D,D,2026-12-18T10:11:40Z,-420,Madrid,DSS56,Antenna Corrective Maintenance,0,90,,,,,
+2026-12-18T10:04:40Z,2026-12-18T10:04:38+00:00,045D,D,2026-12-18T10:11:40Z,-420,Madrid,DSS53,"Spacecraft Telemetry, Tracking, and Command",206,33,5,S,,STA,X
+2026-12-18T10:04:40Z,2026-12-18T10:04:38+00:00,045D,D,2026-12-18T10:11:40Z,-420,Madrid,DSS54,"Spacecraft Telemetry, Tracking, and Command",184,29,5,,,,X
+2026-12-18T10:04:40Z,2026-12-18T10:04:38+00:00,045D,D,2026-12-18T10:11:40Z,-420,Madrid,DSS63,"Spacecraft Telemetry, Tracking, and Command",131,88,5,,,,
+2026-12-18T10:04:40Z,2026-12-18T10:04:38+00:00,045D,D,2026-12-18T10:11:40Z,-420,Madrid,DSS65,"Spacecraft Telemetry, Tracking, and Command",0,90,,,,,
+2026-12-18T10:04:40Z,2026-12-18T10:04:38+00:00,045D,D,2026-12-18T10:11:40Z,-420,Canberra,DSS43,"Spacecraft Telemetry, Tracking, and Command",0,90,,,,,
+2026-12-18T10:04:40Z,2026-12-18T10:04:38+00:00,045D,D,2026-12-18T10:11:40Z,-420,Canberra,DSS34,"Spacecraft Telemetry, Tracking, and Command",0,90,,,,,
+2026-12-18T10:04:40Z,2026-12-18T10:04:38+00:00,045D,D,2026-12-18T10:11:40Z,-420,Canberra,DSS35,"Spacecraft Telemetry, Tracking, and Command",333,43,5,,,,
+2026-12-18T10:04:40Z,2026-12-18T10:04:38+00:00,045D,D,2026-12-18T10:11:40Z,-420,Canberra,DSS36,"Spacecraft Telemetry, Tracking, and Command",0,90,,,,,
+2026-12-18T10:05:40Z,2026-12-18T10:05:38+00:00,045D,D,2026-12-18T10:11:40Z,-360,Goldstone,DSS14,Engineering Upgrades,0,90,,,,,
+2026-12-18T10:05:40Z,2026-12-18T10:05:38+00:00,045D,D,2026-12-18T10:11:40Z,-360,Goldstone,DSS25,"Spacecraft Telemetry, Tracking, and Command",0,90,,,,,
+2026-12-18T10:05:40Z,2026-12-18T10:05:38+00:00,045D,D,2026-12-18T10:11:40Z,-360,Goldstone,DSS24,Antenna Calibration,278,46,1,,,,
+2026-12-18T10:05:40Z,2026-12-18T10:05:38+00:00,045D,D,2026-12-18T10:11:40Z,-360,Goldstone,DSS23,"Spacecraft Telemetry, Tracking, and Command",115,48,1,,,,X
+2026-12-18T10:05:40Z,2026-12-18T10:05:38+00:00,045D,D,2026-12-18T10:11:40Z,-360,Madrid,DSS55,Engineering Upgrades,0,90,,,,,
+2026-12-18T10:05:40Z,2026-12-18T10:05:38+00:00,045D,D,2026-12-18T10:11:40Z,-360,Madrid,DSS56,Antenna Corrective Maintenance,0,90,,,,,
+2026-12-18T10:05:40Z,2026-12-18T10:05:38+00:00,045D,D,2026-12-18T10:11:40Z,-360,Madrid,DSS53,"Spacecraft Telemetry, Tracking, and Command",207,33,4,S,,STA,X
+2026-12-18T10:05:40Z,2026-12-18T10:05:38+00:00,045D,D,2026-12-18T10:11:40Z,-360,Madrid,DSS54,"Spacecraft Telemetry, Tracking, and Command",184,29,4,,,,X
+2026-12-18T10:05:40Z,2026-12-18T10:05:38+00:00,045D,D,2026-12-18T10:11:40Z,-360,Madrid,DSS63,"Spacecraft Telemetry, Tracking, and Command",131,88,4,,,,
+2026-12-18T10:05:40Z,2026-12-18T10:05:38+00:00,045D,D,2026-12-18T10:11:40Z,-360,Madrid,DSS65,"Spacecraft Telemetry, Tracking, and Command",0,90,,,,,
+2026-12-18T10:05:40Z,2026-12-18T10:05:38+00:00,045D,D,2026-12-18T10:11:40Z,-360,Canberra,DSS43,"Spacecraft Telemetry, Tracking, and Command",0,90,,,,,
+2026-12-18T10:05:40Z,2026-12-18T10:05:38+00:00,045D,D,2026-12-18T10:11:40Z,-360,Canberra,DSS34,"Spacecraft Telemetry, Tracking, and Command",0,90,,,,,
+2026-12-18T10:05:40Z,2026-12-18T10:05:38+00:00,045D,D,2026-12-18T10:11:40Z,-360,Canberra,DSS35,"Spacecraft Telemetry, Tracking, and Command",333,43,0,,,,
+2026-12-18T10:05:40Z,2026-12-18T10:05:38+00:00,045D,D,2026-12-18T10:11:40Z,-360,Canberra,DSS36,"Spacecraft Telemetry, Tracking, and Command",0,90,,,,,
+2026-12-18T10:06:40Z,2026-12-18T10:06:38+00:00,045D,D,2026-12-18T10:11:40Z,-299,Goldstone,DSS14,Engineering Upgrades,0,90,,,,,
+2026-12-18T10:06:40Z,2026-12-18T10:06:38+00:00,045D,D,2026-12-18T10:11:40Z,-299,Goldstone,DSS25,"Spacecraft Telemetry, Tracking, and Command",0,90,,,,,
+2026-12-18T10:06:40Z,2026-12-18T10:06:38+00:00,045D,D,2026-12-18T10:11:40Z,-299,Goldstone,DSS24,Antenna Calibration,284,43,4,,,,
+2026-12-18T10:06:40Z,2026-12-18T10:06:38+00:00,045D,D,2026-12-18T10:11:40Z,-299,Goldstone,DSS23,"Spacecraft Telemetry, Tracking, and Command",115,48,4,,,,X
+2026-12-18T10:06:40Z,2026-12-18T10:06:38+00:00,045D,D,2026-12-18T10:11:40Z,-299,Madrid,DSS55,Engineering Upgrades,0,90,,,,,
+2026-12-18T10:06:40Z,2026-12-18T10:06:38+00:00,045D,D,2026-12-18T10:11:40Z,-299,Madrid,DSS56,Antenna Corrective Maintenance,0,90,,,,,
+2026-12-18T10:06:40Z,2026-12-18T10:06:38+00:00,045D,D,2026-12-18T10:11:40Z,-299,Madrid,DSS53,"Spacecraft Telemetry, Tracking, and Command",207,33,6,S,,STA,X
+2026-12-18T10:06:40Z,2026-12-18T10:06:38+00:00,045D,D,2026-12-18T10:11:40Z,-299,Madrid,DSS54,"Spacecraft Telemetry, Tracking, and Command",185,29,6,,,,X
+2026-12-18T10:06:40Z,2026-12-18T10:06:38+00:00,045D,D,2026-12-18T10:11:40Z,-299,Madrid,DSS63,"Spacecraft Telemetry, Tracking, and Command",131,88,6,,,,
+2026-12-18T10:06:40Z,2026-12-18T10:06:38+00:00,045D,D,2026-12-18T10:11:40Z,-299,Madrid,DSS65,"Spacecraft Telemetry, Tracking, and Command",0,90,,,,,
+2026-12-18T10:06:40Z,2026-12-18T10:06:38+00:00,045D,D,2026-12-18T10:11:40Z,-299,Canberra,DSS43,"Spacecraft Telemetry, Tracking, and Command",0,90,,,,,
+2026-12-18T10:06:40Z,2026-12-18T10:06:38+00:00,045D,D,2026-12-18T10:11:40Z,-299,Canberra,DSS34,"Spacecraft Telemetry, Tracking, and Command",0,90,,,,,
+2026-12-18T10:06:40Z,2026-12-18T10:06:38+00:00,045D,D,2026-12-18T10:11:40Z,-299,Canberra,DSS35,"Spacecraft Telemetry, Tracking, and Command",333,43,0,,,,
+2026-12-18T10:06:40Z,2026-12-18T10:06:38+00:00,045D,D,2026-12-18T10:11:40Z,-299,Canberra,DSS36,"Spacecraft Telemetry, Tracking, and Command",0,90,,,,,
+2026-12-18T10:07:41Z,2026-12-18T10:07:38+00:00,045D,D,2026-12-18T10:11:40Z,-239,Goldstone,DSS14,Engineering Upgrades,0,90,,,,,
+2026-12-18T10:07:41Z,2026-12-18T10:07:38+00:00,045D,D,2026-12-18T10:11:40Z,-239,Goldstone,DSS25,"Spacecraft Telemetry, Tracking, and Command",0,90,,,,,
+2026-12-18T10:07:41Z,2026-12-18T10:07:38+00:00,045D,D,2026-12-18T10:11:40Z,-239,Goldstone,DSS24,Antenna Calibration,300,35,4,,,,
+2026-12-18T10:07:41Z,2026-12-18T10:07:38+00:00,045D,D,2026-12-18T10:11:40Z,-239,Goldstone,DSS23,"Spacecraft Telemetry, Tracking, and Command",115,48,4,,,,X
+2026-12-18T10:07:41Z,2026-12-18T10:07:38+00:00,045D,D,2026-12-18T10:11:40Z,-239,Madrid,DSS55,Engineering Upgrades,0,90,,,,,
+2026-12-18T10:07:41Z,2026-12-18T10:07:38+00:00,045D,D,2026-12-18T10:11:40Z,-239,Madrid,DSS56,Antenna Corrective Maintenance,0,90,,,,,
+2026-12-18T10:07:41Z,2026-12-18T10:07:38+00:00,045D,D,2026-12-18T10:11:40Z,-239,Madrid,DSS53,"Spacecraft Telemetry, Tracking, and Command",207,33,14,S,,STA,X
+2026-12-18T10:07:41Z,2026-12-18T10:07:38+00:00,045D,D,2026-12-18T10:11:40Z,-239,Madrid,DSS54,"Spacecraft Telemetry, Tracking, and Command",185,29,14,,,,X
+2026-12-18T10:07:41Z,2026-12-18T10:07:38+00:00,045D,D,2026-12-18T10:11:40Z,-239,Madrid,DSS63,"Spacecraft Telemetry, Tracking, and Command",131,88,14,,,,
+2026-12-18T10:07:41Z,2026-12-18T10:07:38+00:00,045D,D,2026-12-18T10:11:40Z,-239,Madrid,DSS65,"Spacecraft Telemetry, Tracking, and Command",0,90,,,,,
+2026-12-18T10:07:41Z,2026-12-18T10:07:38+00:00,045D,D,2026-12-18T10:11:40Z,-239,Canberra,DSS43,"Spacecraft Telemetry, Tracking, and Command",0,90,,,,,
+2026-12-18T10:07:41Z,2026-12-18T10:07:38+00:00,045D,D,2026-12-18T10:11:40Z,-239,Canberra,DSS34,"Spacecraft Telemetry, Tracking, and Command",0,90,,,,,
+2026-12-18T10:07:41Z,2026-12-18T10:07:38+00:00,045D,D,2026-12-18T10:11:40Z,-239,Canberra,DSS35,"Spacecraft Telemetry, Tracking, and Command",332,42,0,,,,
+2026-12-18T10:07:41Z,2026-12-18T10:07:38+00:00,045D,D,2026-12-18T10:11:40Z,-239,Canberra,DSS36,"Spacecraft Telemetry, Tracking, and Command",0,90,,,,,
+2026-12-18T10:08:41Z,2026-12-18T10:08:38+00:00,045D,D,2026-12-18T10:11:40Z,-179,Goldstone,DSS14,Engineering Upgrades,0,90,,,,,
+2026-12-18T10:08:41Z,2026-12-18T10:08:38+00:00,045D,D,2026-12-18T10:11:40Z,-179,Goldstone,DSS25,"Spacecraft Telemetry, Tracking, and Command",0,90,,,,,
+2026-12-18T10:08:41Z,2026-12-18T10:08:38+00:00,045D,D,2026-12-18T10:11:40Z,-179,Goldstone,DSS24,Antenna Calibration,300,35,0,,,,
+2026-12-18T10:08:41Z,2026-12-18T10:08:38+00:00,045D,D,2026-12-18T10:11:40Z,-179,Goldstone,DSS23,"Spacecraft Telemetry, Tracking, and Command",116,48,0,,,,X
+2026-12-18T10:08:41Z,2026-12-18T10:08:38+00:00,045D,D,2026-12-18T10:11:40Z,-179,Madrid,DSS55,Engineering Upgrades,0,90,,,,,
+2026-12-18T10:08:41Z,2026-12-18T10:08:38+00:00,045D,D,2026-12-18T10:11:40Z,-179,Madrid,DSS56,Antenna Corrective Maintenance,0,90,,,,,
+2026-12-18T10:08:41Z,2026-12-18T10:08:38+00:00,045D,D,2026-12-18T10:11:40Z,-179,Madrid,DSS53,"Spacecraft Telemetry, Tracking, and Command",208,33,10,S,,STA,X
+2026-12-18T10:08:41Z,2026-12-18T10:08:38+00:00,045D,D,2026-12-18T10:11:40Z,-179,Madrid,DSS54,"Spacecraft Telemetry, Tracking, and Command",185,29,10,,,,X
+2026-12-18T10:08:41Z,2026-12-18T10:08:38+00:00,045D,D,2026-12-18T10:11:40Z,-179,Madrid,DSS63,"Spacecraft Telemetry, Tracking, and Command",131,88,10,,,,
+2026-12-18T10:08:41Z,2026-12-18T10:08:38+00:00,045D,D,2026-12-18T10:11:40Z,-179,Madrid,DSS65,"Spacecraft Telemetry, Tracking, and Command",0,90,,,,,
+2026-12-18T10:08:41Z,2026-12-18T10:08:38+00:00,045D,D,2026-12-18T10:11:40Z,-179,Canberra,DSS43,"Spacecraft Telemetry, Tracking, and Command",0,90,,,,,
+2026-12-18T10:08:41Z,2026-12-18T10:08:38+00:00,045D,D,2026-12-18T10:11:40Z,-179,Canberra,DSS34,"Spacecraft Telemetry, Tracking, and Command",0,90,,,,,
+2026-12-18T10:08:41Z,2026-12-18T10:08:38+00:00,045D,D,2026-12-18T10:11:40Z,-179,Canberra,DSS35,"Spacecraft Telemetry, Tracking, and Command",332,42,0,,,,
+2026-12-18T10:08:41Z,2026-12-18T10:08:38+00:00,045D,D,2026-12-18T10:11:40Z,-179,Canberra,DSS36,"Spacecraft Telemetry, Tracking, and Command",0,90,,,,,
+2026-12-18T10:09:41Z,2026-12-18T10:09:38+00:00,045D,D,2026-12-18T10:11:40Z,-119,Goldstone,DSS14,Engineering Upgrades,0,90,,,,,
+2026-12-18T10:09:41Z,2026-12-18T10:09:38+00:00,045D,D,2026-12-18T10:11:40Z,-119,Goldstone,DSS25,"Spacecraft Telemetry, Tracking, and Command",0,90,,,,,
+2026-12-18T10:09:41Z,2026-12-18T10:09:38+00:00,045D,D,2026-12-18T10:11:40Z,-119,Goldstone,DSS24,Antenna Calibration,300,35,0,,,,
+2026-12-18T10:09:41Z,2026-12-18T10:09:38+00:00,045D,D,2026-12-18T10:11:40Z,-119,Goldstone,DSS23,"Spacecraft Telemetry, Tracking, and Command",116,48,0,,,,X
+2026-12-18T10:09:41Z,2026-12-18T10:09:38+00:00,045D,D,2026-12-18T10:11:40Z,-119,Madrid,DSS55,Engineering Upgrades,0,90,,,,,
+2026-12-18T10:09:41Z,2026-12-18T10:09:38+00:00,045D,D,2026-12-18T10:11:40Z,-119,Madrid,DSS56,Antenna Corrective Maintenance,0,90,,,,,
+2026-12-18T10:09:41Z,2026-12-18T10:09:38+00:00,045D,D,2026-12-18T10:11:40Z,-119,Madrid,DSS53,"Spacecraft Telemetry, Tracking, and Command",208,33,9,S,,STA,X
+2026-12-18T10:09:41Z,2026-12-18T10:09:38+00:00,045D,D,2026-12-18T10:11:40Z,-119,Madrid,DSS54,"Spacecraft Telemetry, Tracking, and Command",186,29,9,,,,X
+2026-12-18T10:09:41Z,2026-12-18T10:09:38+00:00,045D,D,2026-12-18T10:11:40Z,-119,Madrid,DSS63,"Spacecraft Telemetry, Tracking, and Command",131,88,9,,,,
+2026-12-18T10:09:41Z,2026-12-18T10:09:38+00:00,045D,D,2026-12-18T10:11:40Z,-119,Madrid,DSS65,"Spacecraft Telemetry, Tracking, and Command",0,90,,,,,
+2026-12-18T10:09:41Z,2026-12-18T10:09:38+00:00,045D,D,2026-12-18T10:11:40Z,-119,Canberra,DSS43,"Spacecraft Telemetry, Tracking, and Command",0,90,,,,,
+2026-12-18T10:09:41Z,2026-12-18T10:09:38+00:00,045D,D,2026-12-18T10:11:40Z,-119,Canberra,DSS34,"Spacecraft Telemetry, Tracking, and Command",0,90,,,,,
+2026-12-18T10:09:41Z,2026-12-18T10:09:38+00:00,045D,D,2026-12-18T10:11:40Z,-119,Canberra,DSS35,"Spacecraft Telemetry, Tracking, and Command",332,42,0,,,,
+2026-12-18T10:09:41Z,2026-12-18T10:09:38+00:00,045D,D,2026-12-18T10:11:40Z,-119,Canberra,DSS36,"Spacecraft Telemetry, Tracking, and Command",0,90,,,,,
+2026-12-18T10:10:41Z,2026-12-18T10:10:38+00:00,045D,D,2026-12-18T10:11:40Z,-59,Goldstone,DSS14,Engineering Upgrades,0,90,,,,,
+2026-12-18T10:10:41Z,2026-12-18T10:10:38+00:00,045D,D,2026-12-18T10:11:40Z,-59,Goldstone,DSS25,"Spacecraft Telemetry, Tracking, and Command",0,90,,,,,
+2026-12-18T10:10:41Z,2026-12-18T10:10:38+00:00,045D,D,2026-12-18T10:11:40Z,-59,Goldstone,DSS24,Antenna Calibration,300,35,0,,,,
+2026-12-18T10:10:41Z,2026-12-18T10:10:38+00:00,045D,D,2026-12-18T10:11:40Z,-59,Goldstone,DSS23,"Spacecraft Telemetry, Tracking, and Command",116,49,0,,,,X
+2026-12-18T10:10:41Z,2026-12-18T10:10:38+00:00,045D,D,2026-12-18T10:11:40Z,-59,Madrid,DSS55,Engineering Upgrades,0,90,,,,,
+2026-12-18T10:10:41Z,2026-12-18T10:10:38+00:00,045D,D,2026-12-18T10:11:40Z,-59,Madrid,DSS56,Antenna Corrective Maintenance,0,90,,,,,
+2026-12-18T10:10:41Z,2026-12-18T10:10:38+00:00,045D,D,2026-12-18T10:11:40Z,-59,Madrid,DSS53,"Spacecraft Telemetry, Tracking, and Command",208,33,10,S,,STA,X
+2026-12-18T10:10:41Z,2026-12-18T10:10:38+00:00,045D,D,2026-12-18T10:11:40Z,-59,Madrid,DSS54,"Spacecraft Telemetry, Tracking, and Command",186,29,10,,,,X
+2026-12-18T10:10:41Z,2026-12-18T10:10:38+00:00,045D,D,2026-12-18T10:11:40Z,-59,Madrid,DSS63,"Spacecraft Telemetry, Tracking, and Command",131,88,9,,,,
+2026-12-18T10:10:41Z,2026-12-18T10:10:38+00:00,045D,D,2026-12-18T10:11:40Z,-59,Madrid,DSS65,"Spacecraft Telemetry, Tracking, and Command",0,90,,,,,
+2026-12-18T10:10:41Z,2026-12-18T10:10:38+00:00,045D,D,2026-12-18T10:11:40Z,-59,Canberra,DSS43,"Spacecraft Telemetry, Tracking, and Command",0,90,,,,,
+2026-12-18T10:10:41Z,2026-12-18T10:10:38+00:00,045D,D,2026-12-18T10:11:40Z,-59,Canberra,DSS34,"Spacecraft Telemetry, Tracking, and Command",0,90,,,,,
+2026-12-18T10:10:41Z,2026-12-18T10:10:38+00:00,045D,D,2026-12-18T10:11:40Z,-59,Canberra,DSS35,"Spacecraft Telemetry, Tracking, and Command",332,42,0,,,,
+2026-12-18T10:10:41Z,2026-12-18T10:10:38+00:00,045D,D,2026-12-18T10:11:40Z,-59,Canberra,DSS36,"Spacecraft Telemetry, Tracking, and Command",0,90,,,,,
+2026-12-18T10:11:41Z,2026-12-18T10:11:38+00:00,045D,D,2026-12-18T10:11:40Z,1,Goldstone,DSS14,Engineering Upgrades,0,90,,,,,
+2026-12-18T10:11:41Z,2026-12-18T10:11:38+00:00,045D,D,2026-12-18T10:11:40Z,1,Goldstone,DSS25,"Spacecraft Telemetry, Tracking, and Command",0,90,,,,,
+2026-12-18T10:11:41Z,2026-12-18T10:11:38+00:00,045D,D,2026-12-18T10:11:40Z,1,Goldstone,DSS24,Antenna Calibration,300,35,0,,,,
+2026-12-18T10:11:41Z,2026-12-18T10:11:38+00:00,045D,D,2026-12-18T10:11:40Z,1,Goldstone,DSS23,"Spacecraft Telemetry, Tracking, and Command",116,49,0,,,,X
+2026-12-18T10:11:41Z,2026-12-18T10:11:38+00:00,045D,D,2026-12-18T10:11:40Z,1,Madrid,DSS55,Engineering Upgrades,0,90,,,,,
+2026-12-18T10:11:41Z,2026-12-18T10:11:38+00:00,045D,D,2026-12-18T10:11:40Z,1,Madrid,DSS56,Antenna Corrective Maintenance,0,90,,,,,
+2026-12-18T10:11:41Z,2026-12-18T10:11:38+00:00,045D,D,2026-12-18T10:11:40Z,1,Madrid,DSS53,"Spacecraft Telemetry, Tracking, and Command",208,32,9,S,,STA,X
+2026-12-18T10:11:41Z,2026-12-18T10:11:38+00:00,045D,D,2026-12-18T10:11:40Z,1,Madrid,DSS54,"Spacecraft Telemetry, Tracking, and Command",186,29,9,,,,X
+2026-12-18T10:11:41Z,2026-12-18T10:11:38+00:00,045D,D,2026-12-18T10:11:40Z,1,Madrid,DSS63,"Spacecraft Telemetry, Tracking, and Command",131,88,9,,,,
+2026-12-18T10:11:41Z,2026-12-18T10:11:38+00:00,045D,D,2026-12-18T10:11:40Z,1,Madrid,DSS65,"Spacecraft Telemetry, Tracking, and Command",0,90,,,,,
+2026-12-18T10:11:41Z,2026-12-18T10:11:38+00:00,045D,D,2026-12-18T10:11:40Z,1,Canberra,DSS43,"Spacecraft Telemetry, Tracking, and Command",0,90,,,,,
+2026-12-18T10:11:41Z,2026-12-18T10:11:38+00:00,045D,D,2026-12-18T10:11:40Z,1,Canberra,DSS34,"Spacecraft Telemetry, Tracking, and Command",0,90,,,,,
+2026-12-18T10:11:41Z,2026-12-18T10:11:38+00:00,045D,D,2026-12-18T10:11:40Z,1,Canberra,DSS35,"Spacecraft Telemetry, Tracking, and Command",331,42,0,,,,
+2026-12-18T10:11:41Z,2026-12-18T10:11:38+00:00,045D,D,2026-12-18T10:11:40Z,1,Canberra,DSS36,"Spacecraft Telemetry, Tracking, and Command",0,90,,,,,
+2026-12-18T10:12:41Z,2026-12-18T10:12:38+00:00,045D,D,2026-12-18T10:11:40Z,61,Goldstone,DSS14,Engineering Upgrades,0,90,,,,,
+2026-12-18T10:12:41Z,2026-12-18T10:12:38+00:00,045D,D,2026-12-18T10:11:40Z,61,Goldstone,DSS25,"Spacecraft Telemetry, Tracking, and Command",0,90,,,,,
+2026-12-18T10:12:41Z,2026-12-18T10:12:38+00:00,045D,D,2026-12-18T10:11:40Z,61,Goldstone,DSS24,Antenna Calibration,300,34,0,,,,
+2026-12-18T10:12:41Z,2026-12-18T10:12:38+00:00,045D,D,2026-12-18T10:11:40Z,61,Goldstone,DSS23,"Spacecraft Telemetry, Tracking, and Command",117,49,0,,,,X
+2026-12-18T10:12:41Z,2026-12-18T10:12:38+00:00,045D,D,2026-12-18T10:11:40Z,61,Madrid,DSS55,Engineering Upgrades,0,90,,,,,
+2026-12-18T10:12:41Z,2026-12-18T10:12:38+00:00,045D,D,2026-12-18T10:11:40Z,61,Madrid,DSS56,Antenna Corrective Maintenance,0,90,,,,,
+2026-12-18T10:12:41Z,2026-12-18T10:12:38+00:00,045D,D,2026-12-18T10:11:40Z,61,Madrid,DSS53,"Spacecraft Telemetry, Tracking, and Command",209,32,7,S,,STA,X
+2026-12-18T10:12:41Z,2026-12-18T10:12:38+00:00,045D,D,2026-12-18T10:11:40Z,61,Madrid,DSS54,"Spacecraft Telemetry, Tracking, and Command",186,29,7,,,,X
+2026-12-18T10:12:41Z,2026-12-18T10:12:38+00:00,045D,D,2026-12-18T10:11:40Z,61,Madrid,DSS63,"Spacecraft Telemetry, Tracking, and Command",131,88,9,,,,
+2026-12-18T10:12:41Z,2026-12-18T10:12:38+00:00,045D,D,2026-12-18T10:11:40Z,61,Madrid,DSS65,"Spacecraft Telemetry, Tracking, and Command",0,90,,,,,
+2026-12-18T10:12:41Z,2026-12-18T10:12:38+00:00,045D,D,2026-12-18T10:11:40Z,61,Canberra,DSS43,"Spacecraft Telemetry, Tracking, and Command",0,90,,,,,
+2026-12-18T10:12:41Z,2026-12-18T10:12:38+00:00,045D,D,2026-12-18T10:11:40Z,61,Canberra,DSS34,"Spacecraft Telemetry, Tracking, and Command",0,90,,,,,
+2026-12-18T10:12:41Z,2026-12-18T10:12:38+00:00,045D,D,2026-12-18T10:11:40Z,61,Canberra,DSS35,"Spacecraft Telemetry, Tracking, and Command",331,42,0,,,,
+2026-12-18T10:12:41Z,2026-12-18T10:12:38+00:00,045D,D,2026-12-18T10:11:40Z,61,Canberra,DSS36,"Spacecraft Telemetry, Tracking, and Command",0,90,,,,,
+2026-12-18T10:13:41Z,2026-12-18T10:13:39+00:00,045D,D,2026-12-18T10:11:40Z,121,Goldstone,DSS14,Engineering Upgrades,0,90,,,,,
+2026-12-18T10:13:41Z,2026-12-18T10:13:39+00:00,045D,D,2026-12-18T10:11:40Z,121,Goldstone,DSS25,"Spacecraft Telemetry, Tracking, and Command",0,90,,,,,
+2026-12-18T10:13:41Z,2026-12-18T10:13:39+00:00,045D,D,2026-12-18T10:11:40Z,121,Goldstone,DSS24,Antenna Calibration,301,35,0,,,,
+2026-12-18T10:13:41Z,2026-12-18T10:13:39+00:00,045D,D,2026-12-18T10:11:40Z,121,Goldstone,DSS23,"Spacecraft Telemetry, Tracking, and Command",117,49,0,,,,X
+2026-12-18T10:13:41Z,2026-12-18T10:13:39+00:00,045D,D,2026-12-18T10:11:40Z,121,Madrid,DSS55,Engineering Upgrades,0,90,,,,,
+2026-12-18T10:13:41Z,2026-12-18T10:13:39+00:00,045D,D,2026-12-18T10:11:40Z,121,Madrid,DSS56,Antenna Corrective Maintenance,0,90,,,,,
+2026-12-18T10:13:41Z,2026-12-18T10:13:39+00:00,045D,D,2026-12-18T10:11:40Z,121,Madrid,DSS53,"Spacecraft Telemetry, Tracking, and Command",209,32,14,S,,STA,X
+2026-12-18T10:13:41Z,2026-12-18T10:13:39+00:00,045D,D,2026-12-18T10:11:40Z,121,Madrid,DSS54,"Spacecraft Telemetry, Tracking, and Command",187,29,14,,,,X
+2026-12-18T10:13:41Z,2026-12-18T10:13:39+00:00,045D,D,2026-12-18T10:11:40Z,121,Madrid,DSS63,"Spacecraft Telemetry, Tracking, and Command",131,88,9,,,,
+2026-12-18T10:13:41Z,2026-12-18T10:13:39+00:00,045D,D,2026-12-18T10:11:40Z,121,Madrid,DSS65,"Spacecraft Telemetry, Tracking, and Command",0,90,,,,,
+2026-12-18T10:13:41Z,2026-12-18T10:13:39+00:00,045D,D,2026-12-18T10:11:40Z,121,Canberra,DSS43,"Spacecraft Telemetry, Tracking, and Command",0,90,,,,,
+2026-12-18T10:13:41Z,2026-12-18T10:13:39+00:00,045D,D,2026-12-18T10:11:40Z,121,Canberra,DSS34,"Spacecraft Telemetry, Tracking, and Command",0,90,,,,,
+2026-12-18T10:13:41Z,2026-12-18T10:13:39+00:00,045D,D,2026-12-18T10:11:40Z,121,Canberra,DSS35,"Spacecraft Telemetry, Tracking, and Command",331,42,5,,,,
+2026-12-18T10:13:41Z,2026-12-18T10:13:39+00:00,045D,D,2026-12-18T10:11:40Z,121,Canberra,DSS36,"Spacecraft Telemetry, Tracking, and Command",0,90,,,,,
+2026-12-18T10:14:41Z,2026-12-18T10:14:39+00:00,045D,D,2026-12-18T10:11:40Z,181,Goldstone,DSS14,Engineering Upgrades,0,90,,,,,
+2026-12-18T10:14:41Z,2026-12-18T10:14:39+00:00,045D,D,2026-12-18T10:11:40Z,181,Goldstone,DSS25,"Spacecraft Telemetry, Tracking, and Command",0,90,,,,,
+2026-12-18T10:14:41Z,2026-12-18T10:14:39+00:00,045D,D,2026-12-18T10:11:40Z,181,Goldstone,DSS24,Antenna Calibration,310,43,0,,,,
+2026-12-18T10:14:41Z,2026-12-18T10:14:39+00:00,045D,D,2026-12-18T10:11:40Z,181,Goldstone,DSS23,"Spacecraft Telemetry, Tracking, and Command",117,49,0,,,,X
+2026-12-18T10:14:41Z,2026-12-18T10:14:39+00:00,045D,D,2026-12-18T10:11:40Z,181,Madrid,DSS55,Engineering Upgrades,0,90,,,,,
+2026-12-18T10:14:41Z,2026-12-18T10:14:39+00:00,045D,D,2026-12-18T10:11:40Z,181,Madrid,DSS56,Antenna Corrective Maintenance,0,90,,,,,
+2026-12-18T10:14:41Z,2026-12-18T10:14:39+00:00,045D,D,2026-12-18T10:11:40Z,181,Madrid,DSS53,"Spacecraft Telemetry, Tracking, and Command",209,32,6,S,,STA,X
+2026-12-18T10:14:41Z,2026-12-18T10:14:39+00:00,045D,D,2026-12-18T10:11:40Z,181,Madrid,DSS54,"Spacecraft Telemetry, Tracking, and Command",187,29,6,,,,X
+2026-12-18T10:14:41Z,2026-12-18T10:14:39+00:00,045D,D,2026-12-18T10:11:40Z,181,Madrid,DSS63,"Spacecraft Telemetry, Tracking, and Command",131,88,9,,,,
+2026-12-18T10:14:41Z,2026-12-18T10:14:39+00:00,045D,D,2026-12-18T10:11:40Z,181,Madrid,DSS65,"Spacecraft Telemetry, Tracking, and Command",0,90,,,,,
+2026-12-18T10:14:41Z,2026-12-18T10:14:39+00:00,045D,D,2026-12-18T10:11:40Z,181,Canberra,DSS43,"Spacecraft Telemetry, Tracking, and Command",0,90,,,,,
+2026-12-18T10:14:41Z,2026-12-18T10:14:39+00:00,045D,D,2026-12-18T10:11:40Z,181,Canberra,DSS34,"Spacecraft Telemetry, Tracking, and Command",0,90,,,,,
+2026-12-18T10:14:41Z,2026-12-18T10:14:39+00:00,045D,D,2026-12-18T10:11:40Z,181,Canberra,DSS35,"Spacecraft Telemetry, Tracking, and Command",330,42,9,,,,
+2026-12-18T10:14:41Z,2026-12-18T10:14:39+00:00,045D,D,2026-12-18T10:11:40Z,181,Canberra,DSS36,"Spacecraft Telemetry, Tracking, and Command",0,90,,,,,
+2026-12-18T10:15:41Z,2026-12-18T10:15:39+00:00,045D,D,2026-12-18T10:11:40Z,241,Goldstone,DSS14,Engineering Upgrades,0,90,,,,,
+2026-12-18T10:15:41Z,2026-12-18T10:15:39+00:00,045D,D,2026-12-18T10:11:40Z,241,Goldstone,DSS25,"Spacecraft Telemetry, Tracking, and Command",0,90,,,,,
+2026-12-18T10:15:41Z,2026-12-18T10:15:39+00:00,045D,D,2026-12-18T10:11:40Z,241,Goldstone,DSS24,Antenna Calibration,310,43,0,,,,
+2026-12-18T10:15:41Z,2026-12-18T10:15:39+00:00,045D,D,2026-12-18T10:11:40Z,241,Goldstone,DSS23,"Spacecraft Telemetry, Tracking, and Command",117,50,0,,,,X
+2026-12-18T10:15:41Z,2026-12-18T10:15:39+00:00,045D,D,2026-12-18T10:11:40Z,241,Madrid,DSS55,Engineering Upgrades,0,90,,,,,
+2026-12-18T10:15:41Z,2026-12-18T10:15:39+00:00,045D,D,2026-12-18T10:11:40Z,241,Madrid,DSS56,Antenna Corrective Maintenance,0,90,,,,,
+2026-12-18T10:15:41Z,2026-12-18T10:15:39+00:00,045D,D,2026-12-18T10:11:40Z,241,Madrid,DSS53,"Spacecraft Telemetry, Tracking, and Command",209,32,6,S,,STA,X
+2026-12-18T10:15:41Z,2026-12-18T10:15:39+00:00,045D,D,2026-12-18T10:11:40Z,241,Madrid,DSS54,"Spacecraft Telemetry, Tracking, and Command",187,29,6,,,,
+2026-12-18T10:15:41Z,2026-12-18T10:15:39+00:00,045D,D,2026-12-18T10:11:40Z,241,Madrid,DSS63,"Spacecraft Telemetry, Tracking, and Command",0,90,,,,,
+2026-12-18T10:15:41Z,2026-12-18T10:15:39+00:00,045D,D,2026-12-18T10:11:40Z,241,Madrid,DSS65,"Spacecraft Telemetry, Tracking, and Command",0,90,,,,,
+2026-12-18T10:15:41Z,2026-12-18T10:15:39+00:00,045D,D,2026-12-18T10:11:40Z,241,Canberra,DSS43,"Spacecraft Telemetry, Tracking, and Command",0,90,,,,,
+2026-12-18T10:15:41Z,2026-12-18T10:15:39+00:00,045D,D,2026-12-18T10:11:40Z,241,Canberra,DSS34,"Spacecraft Telemetry, Tracking, and Command",0,90,,,,,
+2026-12-18T10:15:41Z,2026-12-18T10:15:39+00:00,045D,D,2026-12-18T10:11:40Z,241,Canberra,DSS35,"Spacecraft Telemetry, Tracking, and Command",330,41,7,,,,
+2026-12-18T10:15:41Z,2026-12-18T10:15:39+00:00,045D,D,2026-12-18T10:11:40Z,241,Canberra,DSS36,"Spacecraft Telemetry, Tracking, and Command",0,90,,,,,
+2026-12-18T10:16:41Z,2026-12-18T10:16:39+00:00,045D,D,2026-12-18T10:11:40Z,302,Goldstone,DSS14,Engineering Upgrades,0,90,,,,,
+2026-12-18T10:16:41Z,2026-12-18T10:16:39+00:00,045D,D,2026-12-18T10:11:40Z,302,Goldstone,DSS25,"Spacecraft Telemetry, Tracking, and Command",0,90,,,,,
+2026-12-18T10:16:41Z,2026-12-18T10:16:39+00:00,045D,D,2026-12-18T10:11:40Z,302,Goldstone,DSS24,Antenna Calibration,310,42,1,,,,
+2026-12-18T10:16:41Z,2026-12-18T10:16:39+00:00,045D,D,2026-12-18T10:11:40Z,302,Goldstone,DSS23,"Spacecraft Telemetry, Tracking, and Command",118,50,1,,,,X
+2026-12-18T10:16:41Z,2026-12-18T10:16:39+00:00,045D,D,2026-12-18T10:11:40Z,302,Madrid,DSS55,Engineering Upgrades,0,90,,,,,
+2026-12-18T10:16:41Z,2026-12-18T10:16:39+00:00,045D,D,2026-12-18T10:11:40Z,302,Madrid,DSS56,Antenna Corrective Maintenance,0,90,,,,,
+2026-12-18T10:16:41Z,2026-12-18T10:16:39+00:00,045D,D,2026-12-18T10:11:40Z,302,Madrid,DSS53,"Spacecraft Telemetry, Tracking, and Command",210,32,15,S,,STA,X
+2026-12-18T10:16:41Z,2026-12-18T10:16:39+00:00,045D,D,2026-12-18T10:11:40Z,302,Madrid,DSS54,"Spacecraft Telemetry, Tracking, and Command",144,72,15,,,,
+2026-12-18T10:16:41Z,2026-12-18T10:16:39+00:00,045D,D,2026-12-18T10:11:40Z,302,Madrid,DSS63,"Spacecraft Telemetry, Tracking, and Command",0,90,,,,,
+2026-12-18T10:16:41Z,2026-12-18T10:16:39+00:00,045D,D,2026-12-18T10:11:40Z,302,Madrid,DSS65,"Spacecraft Telemetry, Tracking, and Command",0,90,,,,,
+2026-12-18T10:16:41Z,2026-12-18T10:16:39+00:00,045D,D,2026-12-18T10:11:40Z,302,Canberra,DSS43,"Spacecraft Telemetry, Tracking, and Command",0,90,,,,,
+2026-12-18T10:16:41Z,2026-12-18T10:16:39+00:00,045D,D,2026-12-18T10:11:40Z,302,Canberra,DSS34,"Spacecraft Telemetry, Tracking, and Command",0,90,,,,,
+2026-12-18T10:16:41Z,2026-12-18T10:16:39+00:00,045D,D,2026-12-18T10:11:40Z,302,Canberra,DSS35,"Spacecraft Telemetry, Tracking, and Command",330,41,0,,,,
+2026-12-18T10:16:41Z,2026-12-18T10:16:39+00:00,045D,D,2026-12-18T10:11:40Z,302,Canberra,DSS36,"Spacecraft Telemetry, Tracking, and Command",0,90,,,,,
+2026-12-18T10:17:42Z,2026-12-18T10:17:39+00:00,045D,D,2026-12-18T10:11:40Z,362,Goldstone,DSS14,Engineering Upgrades,0,90,,,,,
+2026-12-18T10:17:42Z,2026-12-18T10:17:39+00:00,045D,D,2026-12-18T10:11:40Z,362,Goldstone,DSS25,"Spacecraft Telemetry, Tracking, and Command",0,90,,,,,
+2026-12-18T10:17:42Z,2026-12-18T10:17:39+00:00,045D,D,2026-12-18T10:11:40Z,362,Goldstone,DSS24,Antenna Calibration,310,42,1,,,,
+2026-12-18T10:17:42Z,2026-12-18T10:17:39+00:00,045D,D,2026-12-18T10:11:40Z,362,Goldstone,DSS23,"Spacecraft Telemetry, Tracking, and Command",118,50,1,,,,X
+2026-12-18T10:17:42Z,2026-12-18T10:17:39+00:00,045D,D,2026-12-18T10:11:40Z,362,Madrid,DSS55,Engineering Upgrades,0,90,,,,,
+2026-12-18T10:17:42Z,2026-12-18T10:17:39+00:00,045D,D,2026-12-18T10:11:40Z,362,Madrid,DSS56,Antenna Corrective Maintenance,0,90,,,,,
+2026-12-18T10:17:42Z,2026-12-18T10:17:39+00:00,045D,D,2026-12-18T10:11:40Z,362,Madrid,DSS53,"Spacecraft Telemetry, Tracking, and Command",210,32,7,S,,STA,X
+2026-12-18T10:17:42Z,2026-12-18T10:17:39+00:00,045D,D,2026-12-18T10:11:40Z,362,Madrid,DSS54,"Spacecraft Telemetry, Tracking, and Command",98,90,7,,,,
+2026-12-18T10:17:42Z,2026-12-18T10:17:39+00:00,045D,D,2026-12-18T10:11:40Z,362,Madrid,DSS63,"Spacecraft Telemetry, Tracking, and Command",0,90,,,,,
+2026-12-18T10:17:42Z,2026-12-18T10:17:39+00:00,045D,D,2026-12-18T10:11:40Z,362,Madrid,DSS65,"Spacecraft Telemetry, Tracking, and Command",0,90,,,,,
+2026-12-18T10:17:42Z,2026-12-18T10:17:39+00:00,045D,D,2026-12-18T10:11:40Z,362,Canberra,DSS43,"Spacecraft Telemetry, Tracking, and Command",0,90,,,,,
+2026-12-18T10:17:42Z,2026-12-18T10:17:39+00:00,045D,D,2026-12-18T10:11:40Z,362,Canberra,DSS34,"Spacecraft Telemetry, Tracking, and Command",0,90,,,,,
+2026-12-18T10:17:42Z,2026-12-18T10:17:39+00:00,045D,D,2026-12-18T10:11:40Z,362,Canberra,DSS35,"Spacecraft Telemetry, Tracking, and Command",330,41,0,,,,
+2026-12-18T10:17:42Z,2026-12-18T10:17:39+00:00,045D,D,2026-12-18T10:11:40Z,362,Canberra,DSS36,"Spacecraft Telemetry, Tracking, and Command",0,90,,,,,
+2026-12-18T10:18:42Z,2026-12-18T10:18:39+00:00,045D,D,2026-12-18T10:11:40Z,422,Goldstone,DSS14,Engineering Upgrades,0,90,,,,,
+2026-12-18T10:18:42Z,2026-12-18T10:18:39+00:00,045D,D,2026-12-18T10:11:40Z,422,Goldstone,DSS25,"Spacecraft Telemetry, Tracking, and Command",0,90,,,,,
+2026-12-18T10:18:42Z,2026-12-18T10:18:39+00:00,045D,D,2026-12-18T10:11:40Z,422,Goldstone,DSS24,Antenna Calibration,310,42,2,,,,
+2026-12-18T10:18:42Z,2026-12-18T10:18:39+00:00,045D,D,2026-12-18T10:11:40Z,422,Goldstone,DSS23,"Spacecraft Telemetry, Tracking, and Command",118,50,2,,,,
+2026-12-18T10:18:42Z,2026-12-18T10:18:39+00:00,045D,D,2026-12-18T10:11:40Z,422,Madrid,DSS55,Engineering Upgrades,0,90,,,,,
+2026-12-18T10:18:42Z,2026-12-18T10:18:39+00:00,045D,D,2026-12-18T10:11:40Z,422,Madrid,DSS56,Antenna Corrective Maintenance,0,90,,,,,
+2026-12-18T10:18:42Z,2026-12-18T10:18:39+00:00,045D,D,2026-12-18T10:11:40Z,422,Madrid,DSS53,"Spacecraft Telemetry, Tracking, and Command",210,32,7,S,,STA,X
+2026-12-18T10:18:42Z,2026-12-18T10:18:39+00:00,045D,D,2026-12-18T10:11:40Z,422,Madrid,DSS54,"Spacecraft Telemetry, Tracking, and Command",90,90,6,,,,
+2026-12-18T10:18:42Z,2026-12-18T10:18:39+00:00,045D,D,2026-12-18T10:11:40Z,422,Madrid,DSS63,"Spacecraft Telemetry, Tracking, and Command",0,90,,,,,
+2026-12-18T10:18:42Z,2026-12-18T10:18:39+00:00,045D,D,2026-12-18T10:11:40Z,422,Madrid,DSS65,"Spacecraft Telemetry, Tracking, and Command",0,90,,,,,
+2026-12-18T10:18:42Z,2026-12-18T10:18:39+00:00,045D,D,2026-12-18T10:11:40Z,422,Canberra,DSS43,"Spacecraft Telemetry, Tracking, and Command",0,90,,,,,
+2026-12-18T10:18:42Z,2026-12-18T10:18:39+00:00,045D,D,2026-12-18T10:11:40Z,422,Canberra,DSS34,"Spacecraft Telemetry, Tracking, and Command",0,90,,,,,
+2026-12-18T10:18:42Z,2026-12-18T10:18:39+00:00,045D,D,2026-12-18T10:11:40Z,422,Canberra,DSS35,"Spacecraft Telemetry, Tracking, and Command",329,41,0,,,,
+2026-12-18T10:18:42Z,2026-12-18T10:18:39+00:00,045D,D,2026-12-18T10:11:40Z,422,Canberra,DSS36,"Spacecraft Telemetry, Tracking, and Command",0,90,,,,,
+2026-12-18T10:19:42Z,2026-12-18T10:19:39+00:00,045D,D,2026-12-18T10:11:40Z,482,Goldstone,DSS14,Engineering Upgrades,0,90,,,,,
+2026-12-18T10:19:42Z,2026-12-18T10:19:39+00:00,045D,D,2026-12-18T10:11:40Z,482,Goldstone,DSS25,"Spacecraft Telemetry, Tracking, and Command",0,90,,,,,
+2026-12-18T10:19:42Z,2026-12-18T10:19:39+00:00,045D,D,2026-12-18T10:11:40Z,482,Goldstone,DSS24,Antenna Calibration,311,42,2,,,,
+2026-12-18T10:19:42Z,2026-12-18T10:19:39+00:00,045D,D,2026-12-18T10:11:40Z,482,Goldstone,DSS23,"Spacecraft Telemetry, Tracking, and Command",118,50,2,,,,
+2026-12-18T10:19:42Z,2026-12-18T10:19:39+00:00,045D,D,2026-12-18T10:11:40Z,482,Madrid,DSS55,Engineering Upgrades,0,90,,,,,
+2026-12-18T10:19:42Z,2026-12-18T10:19:39+00:00,045D,D,2026-12-18T10:11:40Z,482,Madrid,DSS56,Antenna Corrective Maintenance,0,90,,,,,
+2026-12-18T10:19:42Z,2026-12-18T10:19:39+00:00,045D,D,2026-12-18T10:11:40Z,482,Madrid,DSS53,"Spacecraft Telemetry, Tracking, and Command",210,32,7,X,9.8,STA,X
+2026-12-18T10:19:42Z,2026-12-18T10:19:39+00:00,045D,D,2026-12-18T10:11:40Z,482,Madrid,DSS54,"Spacecraft Telemetry, Tracking, and Command",90,90,7,,,,
+2026-12-18T10:19:42Z,2026-12-18T10:19:39+00:00,045D,D,2026-12-18T10:11:40Z,482,Madrid,DSS63,"Spacecraft Telemetry, Tracking, and Command",0,90,,,,,
+2026-12-18T10:19:42Z,2026-12-18T10:19:39+00:00,045D,D,2026-12-18T10:11:40Z,482,Madrid,DSS65,"Spacecraft Telemetry, Tracking, and Command",0,90,,,,,
+2026-12-18T10:19:42Z,2026-12-18T10:19:39+00:00,045D,D,2026-12-18T10:11:40Z,482,Canberra,DSS43,"Spacecraft Telemetry, Tracking, and Command",0,90,,,,,
+2026-12-18T10:19:42Z,2026-12-18T10:19:39+00:00,045D,D,2026-12-18T10:11:40Z,482,Canberra,DSS34,"Spacecraft Telemetry, Tracking, and Command",0,90,,,,,
+2026-12-18T10:19:42Z,2026-12-18T10:19:39+00:00,045D,D,2026-12-18T10:11:40Z,482,Canberra,DSS35,"Spacecraft Telemetry, Tracking, and Command",329,41,0,S,,KPLO,S
+2026-12-18T10:19:42Z,2026-12-18T10:19:39+00:00,045D,D,2026-12-18T10:11:40Z,482,Canberra,DSS36,"Spacecraft Telemetry, Tracking, and Command",0,90,,,,,
+2026-12-18T10:20:42Z,2026-12-18T10:20:39+00:00,045D,D,2026-12-18T10:11:40Z,542,Goldstone,DSS14,Engineering Upgrades,0,90,,,,,
+2026-12-18T10:20:42Z,2026-12-18T10:20:39+00:00,045D,D,2026-12-18T10:11:40Z,542,Goldstone,DSS25,"Spacecraft Telemetry, Tracking, and Command",0,90,,,,,
+2026-12-18T10:20:42Z,2026-12-18T10:20:39+00:00,045D,D,2026-12-18T10:11:40Z,542,Goldstone,DSS24,Antenna Calibration,305,41,0,,,,
+2026-12-18T10:20:42Z,2026-12-18T10:20:39+00:00,045D,D,2026-12-18T10:11:40Z,542,Goldstone,DSS23,"Spacecraft Telemetry, Tracking, and Command",119,50,0,,,,
+2026-12-18T10:20:42Z,2026-12-18T10:20:39+00:00,045D,D,2026-12-18T10:11:40Z,542,Madrid,DSS55,Engineering Upgrades,0,90,,,,,
+2026-12-18T10:20:42Z,2026-12-18T10:20:39+00:00,045D,D,2026-12-18T10:11:40Z,542,Madrid,DSS56,Antenna Corrective Maintenance,0,90,,,,,
+2026-12-18T10:20:42Z,2026-12-18T10:20:39+00:00,045D,D,2026-12-18T10:11:40Z,542,Madrid,DSS53,"Spacecraft Telemetry, Tracking, and Command",211,32,5,S,,STA,X
+2026-12-18T10:20:42Z,2026-12-18T10:20:39+00:00,045D,D,2026-12-18T10:11:40Z,542,Madrid,DSS54,"Spacecraft Telemetry, Tracking, and Command",90,90,5,,,,
+2026-12-18T10:20:42Z,2026-12-18T10:20:39+00:00,045D,D,2026-12-18T10:11:40Z,542,Madrid,DSS63,"Spacecraft Telemetry, Tracking, and Command",0,90,,,,,
+2026-12-18T10:20:42Z,2026-12-18T10:20:39+00:00,045D,D,2026-12-18T10:11:40Z,542,Madrid,DSS65,"Spacecraft Telemetry, Tracking, and Command",0,90,,,,,
+2026-12-18T10:20:42Z,2026-12-18T10:20:39+00:00,045D,D,2026-12-18T10:11:40Z,542,Canberra,DSS43,"Spacecraft Telemetry, Tracking, and Command",0,90,,,,,
+2026-12-18T10:20:42Z,2026-12-18T10:20:39+00:00,045D,D,2026-12-18T10:11:40Z,542,Canberra,DSS34,"Spacecraft Telemetry, Tracking, and Command",0,90,,,,,
+2026-12-18T10:20:42Z,2026-12-18T10:20:39+00:00,045D,D,2026-12-18T10:11:40Z,542,Canberra,DSS35,"Spacecraft Telemetry, Tracking, and Command",329,41,0,S,,KPLO,S
+2026-12-18T10:20:42Z,2026-12-18T10:20:39+00:00,045D,D,2026-12-18T10:11:40Z,542,Canberra,DSS36,"Spacecraft Telemetry, Tracking, and Command",0,90,,,,,
